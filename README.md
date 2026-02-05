@@ -114,3 +114,4 @@ This project is developed under Codetech IT Solutions Pvt Ltd, showcasing profes
 
 OUTPUT:
 
+<img width="1440" height="900" alt="Image" src="https://github.com/user-attachments/assets/34794869-8f77-4762-ba49-9009004abe11" />
