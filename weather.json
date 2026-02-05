@@ -1,0 +1,41 @@
+{
+  "coord": {
+    "lon": 78.48,
+    "lat": 17.38
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 30.5,
+    "feels_like": 32.1,
+    "temp_min": 30.5,
+    "temp_max": 30.5,
+    "pressure": 1012,
+    "humidity": 55
+  },
+  "visibility": 6000,
+  "wind": {
+    "speed": 3.6,
+    "deg": 240
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1691486400,
+  "sys": {
+    "country": "IN",
+    "sunrise": 1691455200,
+    "sunset": 1691502000
+  },
+  "timezone": 19800,
+  "id": 1269843,
+  "name": "Hyderabad",
+  "cod": 200
+}
